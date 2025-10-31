@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jarvis - Settings</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Jarvis Settings</h1>
+        
+        <div class="api-keys">
+            <h2>API Keys</h2>
+            
+            <div class="form-group">
+                <label for="openai-key">OpenAI API Key</label>
+                <div class="input-group">
+                    <input type="password" id="openai-key" placeholder="sk-..." autocomplete="off" aria-label="OpenAI API Key">
+                    <button type="button" class="toggle-visibility" data-target="openai-key" aria-label="Toggle OpenAI key visibility">👁️</button>
+                </div>
+                <p class="help-text">Get your API key from <a href="https://platform.openai.com/api-keys" target="_blank" rel="noopener noreferrer">OpenAI</a></p>
+            </div>
+            
+            <div class="form-group">
+                <label for="gemini-key">Gemini API Key (Required)</label>
+                <div class="input-group">
+                    <input type="password" id="gemini-key" pattern="AIza[0-9A-Za-z\-_]{35}" placeholder="AIza..." autocomplete="off" aria-label="Gemini API Key" required>
+                    <button type="button" class="toggle-visibility" data-target="gemini-key" aria-label="Toggle Gemini key visibility">👁️</button>
+                </div>
+                <p class="help-text">Get your API key from <a href="https://makersuite.google.com/app/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio / MakerSuite</a></p>
+                <p class="help-text">Key should start with 'AIza' followed by 35 characters</p>
+            </div>
+
+            <div class="form-group">
+                <label for="google-ai-key">Legacy Google AI API Key (Optional)</label>
+                <div class="input-group">
+                    <input type="password" id="google-ai-key" placeholder="Optional" autocomplete="off" aria-label="Legacy Google AI API Key">
+                    <button type="button" class="toggle-visibility" data-target="google-ai-key" aria-label="Toggle Google AI key visibility">👁️</button>
+                </div>
+                <p class="help-text">Legacy key for older Google AI services (not required for Gemini)</p>
+            </div>
+            
+            <div class="form-group">
+                <label for="api-base-url">API Base URL</label>
+                <input type="text" id="api-base-url" placeholder="https://api.openai.com/v1" aria-label="API Base URL">
+                <p class="help-text">Default: https://api.openai.com/v1</p>
+            </div>
+            
+            <div class="form-actions">
+                <button id="save-btn" type="button" class="btn btn-primary">Save Settings</button>
+                <span id="status" class="status-message"></span>
+            </div>
+        </div>
+    </div>
+    
+    <script src="settings.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jarvis AI Assistant</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container" id="app">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <span class="logo-icon">🤖</span>
+        <span class="logo-text">Jarvis</span>
+      </div>
+      <div class="header-buttons">
+        <button class="clear-chat-btn" id="clearChatBtn" title="Clear chat history">🗑️</button>
+        <button class="settings-btn" id="settingsBtn" title="Open Settings">⚙️</button>
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">🌙</button>
+      </div>
+    </div>
+
+    <!-- Chat Container -->
+    <div class="chat-container" id="chatContainer">
+      <div class="welcome-message">
+        <h2>👋 Hey, I'm Jarvis!</h2>
+        <p>Your AI-powered assistant. I can help you with:</p>
+        <ul>
+          <li>✍️ Writing content</li>
+          <li>📝 Summarizing text</li>
+          <li>🌐 Translating languages</li>
+          <li>✅ Proofreading & fixing grammar</li>
+          <li>🔄 Rewriting & rephrasing</li>
+          <li>💬 General chat & questions</li>
+        </ul>
+        <p class="tip">💡 Try: "Summarize this page" or "Write an email about..."</p>
+      </div>
+    </div>
+
+    <!-- Input Area -->
+    <div class="input-area">
+      <div class="input-wrapper">
+        <textarea 
+          id="userInput" 
+          placeholder="Type your message or command..."
+          rows="1"
+        ></textarea>
+        <button class="voice-btn" id="voiceBtn" title="Voice input">
+          🎤
+        </button>
+        <button class="send-btn" id="sendBtn" title="Send message">
+          ➤
+        </button>
+      </div>
+      <div class="quick-actions">
+        <button class="quick-btn" data-command="summarize">📝 Summarize Page</button>
+        <button class="quick-btn" data-command="translate">🌐 Translate</button>
+        <button class="quick-btn" data-command="grammar">✅ Fix Grammar</button>
+      </div>
+    </div>
+  
+      <!-- Status Bar -->
+      <div id="statusBar" class="status-bar">Ready</div>
+    </div>
+    <!-- Load popup script -->
+    <script src="popup.js"></script>
+  </body>
+  </html>

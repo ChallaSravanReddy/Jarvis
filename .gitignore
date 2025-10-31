@@ -1,0 +1,21 @@
+# Environment variables
+.env
+.env.local
+
+# Node modules
+node_modules/
+
+# Build directories
+/dist/
+/build/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
